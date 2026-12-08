@@ -1,0 +1,18 @@
+# OS and editor files
+.DS_Store
+.vscode/
+*.swp
+
+# Build and test output
+dist/
+build/
+coverage/
+.cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated runtime artifacts
+generated/
